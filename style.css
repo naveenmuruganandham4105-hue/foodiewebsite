@@ -1,0 +1,452 @@
+html{
+    scroll-behavior: smooth;
+}
+body{
+    margin: 0;
+    background-color: rgb(173, 136, 212);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+
+.one{
+    background-color: rgb(0, 0, 0);
+    color: white;
+    position: fixed;
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    width: 1550px;
+    height: 80px;
+   
+}
+.logo img{
+    height: 100px;
+    width: 200px;
+    
+}
+ul,li,.img1{
+    display: inline-block;
+}
+li{
+    font-size:xx-large;
+}
+ul{
+    margin-left: 45%;
+    margin-bottom: 30px;
+   
+}
+li:hover{
+    color: rgb(255, 223, 105);
+}
+.welcome{
+  
+}
+.two {
+    background-color: rgb(180, 220, 255);
+  display: flex;              
+  gap: 24px;                  
+  justify-content: center;    
+  margin-top: 90px;
+  margin-bottom: 10px;           
+}
+
+.two img {
+  height: 300px;              
+  width: auto;                
+  object-fit: cover;          
+  border-radius: 30px;         
+}
+.p2{
+    margin-top: 100px;
+}
+.p3{
+    margin-top: 200px;
+}
+.p4{
+    margin-top: 200px;
+}
+.p5{
+    margin-top: 200px;
+}
+.p6{
+    margin-top: 100px;
+}
+.about{
+    background-color: rgb(255, 232, 201);
+}
+h1{
+    margin-bottom: 10;
+    margin-top: 0;
+}
+p{
+    margin-top: 0;
+    padding: 30px;
+}
+.about{
+    display: inline-block;
+}
+.aboutpara{
+    font-size: x-large;
+}
+.four {
+    display: flex;
+    background-color: rgb(77, 77, 77);
+    border-radius: 100px;
+    margin-bottom: 30px;
+}
+img.p8{
+    margin: 10px;
+    height: 100px;
+    width: 180px;
+    border-radius: 100px;
+    border: 10px double orange;
+}
+.swiggy{
+    margin-top: 50px;
+    margin-left: 100px;
+}
+.five{
+    display: flex;
+    background-color: rgb(77, 77, 77);
+    border-radius: 100px;
+    margin-bottom: 30px;
+}
+img.p9{
+    display: flex;
+    margin: 10px;
+    height: 110px;
+    width: 110px;
+    margin-left: 40px;
+    border-radius: 100px;
+    border: 10px double red;
+
+}
+.p8:hover{
+    border-color: blue;
+}
+.p9:hover{
+    border-color: blue;
+}
+.p10:hover{
+    border-color: blue;
+}
+.zomato{
+    margin-top: 50px;
+    margin-left: 130px;
+}
+.six{
+    display: flex;
+    background-color: rgb(77, 77, 77);
+    border-radius: 100px;
+    margin-bottom: 30px;
+}
+img.p10{
+    display: flex;
+    margin: 10px;
+    height: 110px;
+    width: 110px;
+    margin-left: 40px;
+    border-radius: 100px;
+    border-radius: 100px;
+    border: 10px double yellow;
+}
+.domino{
+    margin-top: 50px;
+    margin-left: 130px;
+}
+
+.foodmenu{
+    margin-left: 160px;
+}
+.fi{
+    margin-right: 30px;
+}
+
+
+.headingbiryani{
+    font-size: xx-large;
+    margin-left: 10px;
+}
+.biryani{
+    background-color: rgb(250, 255, 191);
+    margin: 20px;
+    border: 0;
+}
+.birimg1{
+    height: 250px;
+    width: 250px;
+    margin-left: 22px;
+    margin-top: 22px;
+    
+    
+    
+}
+.biryani1{
+    border-color: black;
+    border-width: 20px;
+    border-style: solid;
+    display: inline-block;
+    width: 300px;
+    border-radius: 20px;
+    cursor: pointer;
+    background-color: rgb(167, 167, 167);
+    margin-right: 70px;
+    margin-left: 70px;
+    margin-bottom: 50px;
+}
+.biryani1:hover{
+   border-color: rgb(255, 94, 94);
+   background-color: rgb(230, 202, 93);
+   color: white;
+   border-radius: 50px;
+}
+.biryani1p{
+    font-size: x-large;
+    color: black;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+.headingburger{
+    font-size: xx-large;
+    margin-left: 10px;
+}
+.burger{
+    background-color: rgb(255, 212, 224);
+    margin: 20px;
+    border: 0;
+}
+.burimg1{
+    height: 250px;
+    width: 250px;
+    margin-left: 22px;
+    margin-top: 22px;
+    
+    
+    
+}
+.burger1{
+    border-color: black;
+    border-width: 20px;
+    border-style: solid;
+    display: inline-block;
+    width: 300px;
+    border-radius: 20px;
+    cursor: pointer;
+    background-color: rgb(167, 167, 167);
+    margin-right: 70px;
+    margin-left: 70px;
+    margin-bottom: 50px;
+}
+.burger1:hover{
+   border-color: rgb(235, 160, 122);
+   background-color: rgb(238, 103, 103);
+   color: white;
+   border-radius: 50px;
+}
+
+
+.headingpizza{
+    font-size: xx-large;
+    margin-left: 10px;
+}
+.pizza{
+    background-color: rgb(210, 97, 97);
+    margin: 20px;
+    border: 0;
+}
+.pizimg1{
+    height: 250px;
+    width: 250px;
+    margin-left: 22px;
+    margin-top: 22px;
+    
+    
+    
+}
+.pizza1{
+    border-color: black;
+    border-width: 20px;
+    border-style: solid;
+    display: inline-block;
+    width: 300px;
+    border-radius: 20px;
+    cursor: pointer;
+    background-color: rgb(167, 167, 167);
+    margin-right: 70px;
+    margin-left: 70px;
+    margin-bottom: 50px;
+}
+.pizza1:hover{
+   border-color: rgb(202, 136, 82);
+   background-color: rgb(193, 171, 78);
+   color: white;
+   border-radius: 50px;
+}
+
+.headingvegfoods{
+    font-size: xx-large;
+    margin-left: 10px;
+}
+.vegfoods{
+    background-color: rgb(157, 250, 226);
+    margin: 20px;
+    border: 0;
+}
+.vfimg1{
+    height: 250px;
+    width: 250px;
+    margin-left: 22px;
+    margin-top: 22px;
+    
+    
+    
+}
+.vf1{
+    border-color: black;
+    border-width: 20px;
+    border-style: solid;
+    display: inline-block;
+    width: 300px;
+    border-radius: 20px;
+    cursor: pointer;
+    background-color: rgb(167, 167, 167);
+    margin-right: 70px;
+    margin-left: 70px;
+    margin-bottom: 50px;
+}
+.vf1:hover{
+   border-color: rgb(255, 253, 125);
+   background-color: rgb(176, 51, 51);
+   color: white;
+   border-radius: 50px;
+}
+
+.headingff{
+    font-size: xx-large;
+    margin-left: 10px;
+}
+.frenchfry{
+    background-color: rgb(101, 108, 94);
+    margin: 20px;
+    border: 0;
+}
+.ffimg1{
+    height: 250px;
+    width: 250px;
+    margin-left: 22px;
+    margin-top: 22px;
+    
+    
+    
+}
+.ff1{
+    border-color: black;
+    border-width: 20px;
+    border-style: solid;
+    display: inline-block;
+    width: 300px;
+    border-radius: 20px;
+    cursor: pointer;
+    background-color: rgb(167, 167, 167);
+    margin-right: 70px;
+    margin-left: 70px;
+    margin-bottom: 50px;
+}
+.ff1:hover{
+   border-color: rgb(255, 255, 255);
+   background-color: rgb(176, 51, 51);
+   color: white;
+   border-radius: 50px;
+}
+
+.headingjuice{
+    font-size: xx-large;
+    margin-left: 10px;
+}
+.juice{
+    background-color: rgb(220, 153, 201);
+    margin: 20px;
+    border: 0;
+}
+.jimg1{
+    height: 250px;
+    width: 250px;
+    margin-left: 22px;
+    margin-top: 22px;
+    
+    
+    
+}
+.j1{
+    border-color: black;
+    border-width: 20px;
+    border-style: solid;
+    display: inline-block;
+    width: 300px;
+    border-radius: 20px;
+    cursor: pointer;
+    background-color: rgb(167, 167, 167);
+    margin-right: 70px;
+    margin-left: 70px;
+    margin-bottom: 50px;
+}
+.j1:hover{
+   border-color: rgb(64, 78, 41);
+   background-color: rgb(46, 51, 92);
+   color: white;
+   border-radius: 50px;
+}
+
+.headingdinner{
+    font-size: xx-large;
+    margin-left: 10px;
+}
+.dinner{
+    background-color: rgb(69, 132, 69);
+    margin: 20px;
+    border: 0;
+}
+.dimg1{
+    height: 250px;
+    width: 250px;
+    margin-left: 22px;
+    margin-top: 22px;
+    
+    
+    
+}
+.d1{
+    border-color: black;
+    border-width: 20px;
+    border-style: solid;
+    display: inline-block;
+    width: 300px;
+    border-radius: 20px;
+    cursor: pointer;
+    background-color: rgb(167, 167, 167);
+    margin-right: 70px;
+    margin-left: 70px;
+    margin-bottom: 50px;
+}
+.d1:hover{
+   border-color: rgb(247, 98, 98);
+   background-color: rgb(98, 111, 212);
+   color: white;
+   border-radius: 50px;
+}
+
+.contactpara{
+    font-size: xx-large;
+    background-color: rgb(135, 117, 94);
+    margin: 20px;
+}
+
+footer{
+    text-align: center;
+    background-color: black;
+    color: white;
+    font-size: larger;
+    padding: 15px;
+}
