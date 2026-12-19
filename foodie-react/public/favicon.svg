@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF2E63" />
+      <stop offset="52%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#0EA5E9" />
+    </linearGradient>
+    <linearGradient id="sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="64" height="64" rx="16" fill="url(#bg)" />
+  <rect x="0" y="0" width="64" height="64" rx="16" fill="url(#sheen)" />
+  <!-- Bold crisp rounded F -->
+  <path
+    d="M24 15h21a4 4 0 0 1 0 8H28v6.5h13.5a3.8 3.8 0 0 1 0 7.6H28V46a4 4 0 0 1-8 0V19a4 4 0 0 1 4-4z"
+    fill="#FFFFFF"
+  />
+  <!-- Playful cyan dot echoing the logo wink -->
+  <circle cx="43.5" cy="44.5" r="4.8" fill="#141937" />
+  <circle cx="43.5" cy="44.5" r="2.6" fill="#22D3EE" />
+</svg>
